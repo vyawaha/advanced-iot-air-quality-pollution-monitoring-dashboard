@@ -1,0 +1,101 @@
+Timestamp,MQ135,PM2.5,Temperature,Humidity,AQI,Category,Alert
+2026-06-12 22:30:34,135,29.8,28.1,61.4,88,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:35,142,30.7,27.9,62.7,90,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:36,147,36.5,28.0,64.3,103,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:37,138,37.4,28.3,65.0,106,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:38,143,32.2,28.5,66.0,93,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:39,144,37.3,28.2,65.0,105,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:40,156,40.3,27.8,65.9,113,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:41,165,44.5,27.4,63.9,123,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:42,161,43.3,27.2,62.6,120,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:43,172,45.1,26.8,62.8,125,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:44,170,48.5,26.9,64.5,133,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:45,169,47.9,26.7,66.3,132,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:46,154,43.9,26.2,64.9,122,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:47,152,42.2,26.3,66.4,117,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:48,166,44.9,25.9,66.6,124,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:49,180,48.4,25.5,65.1,133,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:50,166,53.0,25.2,66.0,144,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:51,153,45.6,25.4,66.8,126,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:52,148,38.8,25.2,65.7,109,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:30:53,147,32.7,25.5,65.3,94,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:54,154,25.1,25.8,65.0,78,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:55,142,31.9,25.7,65.4,93,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:56,134,30.6,25.4,66.5,90,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:57,129,33.9,25.1,68.0,97,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:58,137,26.5,25.2,68.0,81,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:30:59,139,25.5,25.1,68.2,79,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:00,142,25.8,24.7,67.2,80,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:01,134,29.2,24.3,65.8,87,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:02,119,24.2,24.0,65.4,76,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:03,108,29.8,23.7,64.7,88,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:04,118,35.4,23.8,66.7,100,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:05,120,41.6,23.9,66.1,116,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:06,124,47.2,23.5,65.4,130,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:07,113,53.6,23.0,64.1,146,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:08,127,61.0,23.1,64.4,154,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:31:09,124,59.8,23.2,65.8,153,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:31:10,114,57.2,23.0,67.0,152,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:31:11,115,52.1,22.9,68.1,142,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:12,130,51.3,22.9,66.5,140,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:13,144,44.1,22.9,66.1,122,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:14,130,39.5,23.0,65.8,111,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:15,130,32.6,23.1,64.8,94,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:16,121,40.5,23.5,63.1,113,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:17,135,35.4,23.3,64.6,100,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:18,128,43.3,23.0,63.6,120,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:19,141,43.4,22.8,64.1,120,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:20,133,36.5,23.0,65.0,103,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:31:21,126,33.0,23.4,66.7,95,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:22,117,25.7,23.6,66.0,80,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:31:23,103,31.9,23.3,66.4,93,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:38:38,154,36.8,27.8,59.0,104,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:43,165,40.3,27.6,58.7,113,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:45,172,42.9,27.8,60.1,119,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:47,165,49.3,28.2,61.0,135,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:49,173,47.6,27.7,61.4,131,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:51,172,41.6,27.9,62.4,116,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:53,179,44.6,27.7,63.7,123,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:55,177,48.8,27.8,62.9,134,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:57,187,47.9,27.4,62.1,132,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:38:59,193,53.5,27.6,60.8,145,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:01,180,61.5,27.7,59.1,154,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:39:03,174,55.2,27.3,58.4,150,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:05,164,49.3,27.2,59.9,135,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:07,162,49.2,27.0,60.3,135,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:09,160,46.9,27.0,61.0,129,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:11,167,45.5,27.3,59.2,126,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:14,158,47.3,26.9,59.2,130,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:16,170,50.3,26.5,57.7,137,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:18,168,48.5,26.8,56.1,133,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:20,174,52.9,26.7,56.6,144,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:22,186,51.0,26.8,57.0,139,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:24,180,50.2,26.6,58.3,137,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:26,183,48.8,26.3,57.0,134,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:28,177,50.2,25.9,56.5,137,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:31,186,47.1,25.9,55.4,130,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:33,179,50.9,26.0,55.3,139,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:35,177,58.6,26.2,53.5,153,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:39:37,172,61.9,25.8,54.6,154,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:39:39,177,54.8,25.5,53.7,149,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:41,188,59.9,25.3,54.2,153,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:39:44,180,56.9,25.4,54.9,152,Unhealthy,ALERT: Reduce outdoor activities.
+2026-06-12 22:39:46,179,49.2,25.2,56.9,135,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:48,170,42.7,25.1,56.2,119,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:50,162,41.1,25.3,54.3,115,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:52,157,35.7,25.8,52.4,101,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:39:54,162,34.4,25.6,52.3,98,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:39:56,154,31.9,25.6,53.9,93,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:39:59,154,27.8,25.4,53.8,84,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:01,169,30.8,24.9,55.4,90,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:03,171,36.5,24.6,56.0,103,Unhealthy for Sensitive Groups,Warning: Children and elderly should avoid prolonged exposure.
+2026-06-12 22:40:05,165,35.1,24.7,56.5,99,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:07,155,32.5,24.8,56.3,94,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:09,161,29.4,24.9,54.5,87,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:11,158,26.0,25.4,55.9,80,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:13,148,31.7,25.6,54.7,92,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:16,147,23.7,25.8,53.9,75,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:18,155,17.8,25.4,53.4,63,Moderate,Advisory: Sensitive individuals should limit outdoor activity.
+2026-06-12 22:40:20,161,11.9,25.1,55.2,50,Good,No Alert
+2026-06-12 22:40:22,169,5.3,25.3,55.1,22,Good,No Alert
+2026-06-12 22:40:24,174,11.9,25.2,57.1,50,Good,No Alert
